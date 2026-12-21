@@ -1,0 +1,515 @@
+{
+  "Exceptions": {
+    "Filter": {
+      "Invalid": "The filter or sort is not valid. Check the field names and values."
+    },
+    "ConcurrencyConflict": "This record was changed by someone else. Reload it and try again.",
+    "RateLimitExceeded": "Request limit exceeded. Please try again in {0} seconds.",
+    "ValidationFailed": "The submitted data could not be validated. Please review the fields.",
+    "Unexpected": "An unexpected error occurred. Please try again later.",
+    "Request": {
+      "HttpsRequired": "This request must be sent over HTTPS.",
+      "MaintenanceMode": "The system is under maintenance. Please try again later.",
+      "SuspiciousInput": "The value of '{0}' contains input that is not allowed.",
+      "AccessDenied": "You do not have permission to access this resource."
+    },
+    "UserSessions": {
+      "SessionTerminated": "Your session has ended. Please sign in again to continue."
+    },
+    "Pagination": {
+      "Invalid": "Page and page size must be at least 1.",
+      "PageSizeExceeded": "A maximum of {0} records can be listed per page."
+    },
+    "Recaptcha": {
+      "Invalid": "Security verification failed. Please refresh the page and try again.",
+      "InvalidRequest": "This action requires security verification, but no verification data was provided."
+    },
+    "ApiKey": {
+      "NotFound": "API key not found.",
+      "Invalid": "The API key is invalid.",
+      "Revoked": "The API key has been revoked.",
+      "Expired": "The API key has expired.",
+      "Missing": "The request does not include an API key."
+    },
+    "User": {
+      "PermissionsChanged": "Your permissions have changed. Please sign in again.",
+      "TwoFactorRequired": "This action requires two-factor authentication.",
+      "Unauthenticated": "Authentication is required for this action. Please sign in.",
+      "ForbiddenRole": "You do not have an authorized role for this action. Required roles: {0}",
+      "ForbiddenPermission": "You do not have the required permission for this action. Required permissions: {0}",
+      "NotFound": "User not found.",
+      "NotFoundByEmail": "No user is registered with this email address.",
+      "DuplicateEmail": "This email address is already registered.",
+      "DuplicateUsername": "This username is already in use by another account.",
+      "Inactive": "Your account has been deactivated. Please contact your administrator for support.",
+      "Locked": "Your account has been locked. Please contact your administrator for support.",
+      "EmailNotConfirmed": "You need to verify your email address to continue.",
+      "StatusUnavailable": "Your account status could not be verified. Please sign in again.",
+      "InvalidCredentials": "Incorrect username, email or password.",
+      "NotDeleted": "This user is not deleted, so it cannot be restored."
+    },
+    "Auth": {
+      "InvalidCredentials": "Incorrect username, email or password.",
+      "InvalidVerificationCode": "The verification code is invalid or has expired. Please request a new code.",
+      "InvalidRefreshToken": "Your session credentials are invalid or have expired. Please sign in again.",
+      "RefreshTokenReuse": "Your session was terminated for security reasons. Please sign in again."
+    },
+    "VerificationCode": {
+      "InvalidOrExpired": "The verification code is invalid or has expired. Please request a new code."
+    },
+    "BlackListIp": {
+      "NotFound": "Blacklist record not found.",
+      "AlreadyExists": "This IP address is already blacklisted.",
+      "NotDeleted": "This record cannot be restored because it has not been deleted."
+    },
+    "Role": {
+      "NotFound": "Role not found.",
+      "AlreadyExists": "A role with this key already exists.",
+      "NotDeleted": "This role cannot be restored because it has not been deleted."
+    },
+    "UserRole": {
+      "NotFound": "Role assignment not found.",
+      "AlreadyExists": "This role is already assigned to the user."
+    },
+    "Permission": {
+      "NotFound": "Permission not found.",
+      "AlreadyExists": "A permission with this key already exists.",
+      "NotDeleted": "This permission cannot be restored because it has not been deleted."
+    },
+    "UserPermission": {
+      "NotFound": "User permission not found.",
+      "AlreadyExists": "This permission is already granted to the user.",
+      "NotDeleted": "This user permission cannot be restored because it has not been deleted."
+    },
+    "MetaDataKey": {
+      "NotFound": "Metadata key not found.",
+      "DuplicateKey": "This metadata key is already defined.",
+      "NotDeleted": "This metadata key cannot be restored because it has not been deleted."
+    },
+    "UserMetaData": {
+      "NotFound": "Metadata record not found.",
+      "DuplicateKey": "This metadata key is already defined for the user.",
+      "Unauthorized": "You do not have permission to delete this metadata record."
+    },
+    "LoginHistory": {
+      "NotFound": "Session record not found."
+    },
+    "Precondition": {
+      "Failed": "This record was changed by someone else. Reload it and try again.",
+      "Required": "This request must send the version of the record (If-Match header)."
+    },
+    "Api": {
+      "VersionRetired": "API version {0} is no longer available."
+    },
+    "Settings": {
+      "NotAllowed": "The setting '{0}' cannot be changed at run time.",
+      "Invalid": "The value given for the setting '{0}' is not valid."
+    },
+    "Workflow": {
+      "InvalidTransition": "'{0}' cannot be applied while the record is '{1}'.",
+      "NotPermitted": "You are not allowed to take this step.",
+      "CommentRequired": "A comment is required for this step."
+    },
+    "Image": {
+      "Invalid": "The file is not a valid image.",
+      "TooLarge": "The image is too large."
+    },
+    "Report": {
+      "NotFound": "The report could not be found.",
+      "InvalidSchedule": "The report schedule is not valid.",
+      "InvalidRecipient": "One of the recipients is not allowed.",
+      "TooManySchedules": "You have reached the maximum number of scheduled reports.",
+      "TooLarge": "The report is too large to be sent."
+    },
+    "Payment": {
+      "GatewayError": "The payment provider could not be reached.",
+      "InvalidCallback": "The payment callback could not be verified."
+    },
+    "Feature": {
+      "Disabled": "This feature is not available."
+    },
+    "Idempotency": {
+      "InProgress": "The same request is already being processed. Please wait."
+    },
+    "Import": {
+      "CellTooLong": "A cell in the file is too long.",
+      "InvalidFile": "The file could not be read.",
+      "InvalidValue": "'{0}' is not a valid value for '{1}'.",
+      "MissingColumn": "The column '{0}' is missing.",
+      "Required": "'{0}' must not be empty.",
+      "TooLarge": "The file is too large.",
+      "TooManyRows": "The file has more than {0} rows."
+    },
+    "RefreshToken": {
+      "Invalid": "Invalid refresh token.",
+      "Reused": "Refresh token reuse detected. All sessions have been revoked."
+    },
+    "Storage": {
+      "ContentMismatch": "The file content does not match its type ({0}).",
+      "ExtensionNotAllowed": "This file type ({0}) is not allowed.",
+      "FileTooLarge": "The file is too large. The maximum is {0} MB.",
+      "Infected": "The file was rejected by the virus scanner."
+    },
+    "Tenant": {
+      "Invalid": "The tenant id is not valid.",
+      "Mismatch": "You cannot access this tenant.",
+      "NotFound": "The tenant was not found.",
+      "Required": "A tenant is required for this request."
+    },
+    "Backup": {
+      "NotFound": "Backup not found.",
+      "NotFoundInBackupsFolder": "The backup file was not found. It may have been deleted or moved."
+    },
+    "UserSetting": {
+      "NotFound": "Setting not found.",
+      "InvalidValue": "The value is not valid for this setting.",
+      "DuplicateKey": "This setting already exists.",
+      "Unauthorized": "You cannot change this setting."
+    }
+  },
+  "Responses": {
+    "Auth": {
+      "ForgotPassword": {
+        "Sent": "A password reset code has been sent to your email address.",
+        "Subject": "Password Reset Code",
+        "Body": "Your password reset code: <b>{0}</b><br/>The code is valid for 2 minutes. If you did not request this, please ignore this email."
+      },
+      "ResetPassword": {
+        "Success": "Your password has been updated. You can now sign in with your new password."
+      },
+      "Logout": {
+        "Success": "You have been signed out securely."
+      },
+      "User": {
+        "SendEmailVerification": {
+          "Subject": "Email Verification Code",
+          "Body": "Your email verification code: <b>{0}</b><br/>The code is valid for 2 minutes.",
+          "Sent": "A verification code has been sent to your email address."
+        },
+        "UpdatePassword": {
+          "Success": "Your password has been updated."
+        },
+        "VerifyEmail": {
+          "Success": "Your email address has been verified."
+        },
+        "SendEmailChange": {
+          "Subject": "Email Change Code",
+          "Body": "Your email change code: <b>{0}</b><br/>The code is valid for 2 minutes. If you did not request this, please ignore this email.",
+          "Sent": "A verification code has been sent to your new email address."
+        },
+        "ConfirmEmailChange": {
+          "Success": "Your email address has been changed."
+        }
+      }
+    },
+    "UserSessions": {
+      "RemoteLogout": {
+        "Success": "The user's session has been terminated."
+      }
+    },
+    "ApiKey": {
+      "SendCode": {
+        "Subject": "API Key Verification Code",
+        "Body": "Your verification code for the API key operation: <b>{0}</b><br/>The code is valid for 2 minutes. If you did not initiate this, please review your account security.",
+        "Sent": "A verification code has been sent to your email address."
+      }
+    }
+  },
+  "Mail": {
+    "Auth": {
+      "TwoFactor": {
+        "Subject": "Sign-in Verification Code",
+        "Body": "Your sign-in verification code: <b>{0}</b><br/>The code is valid for 2 minutes. If this sign-in attempt was not you, change your password immediately."
+      }
+    }
+  },
+  "Validations": {
+    "Common": {
+      "Id": {
+        "Required": "Record ID is required."
+      },
+      "Page": {
+        "Required": "Page number is required.",
+        "GreaterThan": "Page number must be greater than 0."
+      },
+      "Size": {
+        "Required": "Page size is required.",
+        "GreaterThan": "Page size must be greater than 0.",
+        "MaxSize": "Page size cannot exceed {0}."
+      },
+      "UserId": {
+        "Required": "User ID is required.",
+        "InvalidFormat": "User ID is not in a valid format."
+      },
+      "VerificationCode": {
+        "Required": "Verification code is required.",
+        "InvalidLength": "Verification code must be {0} characters long."
+      }
+    },
+    "BlackListIp": {
+      "IpAddress": {
+        "Required": "IP address is required.",
+        "Invalid": "Please enter a valid IP address."
+      },
+      "Reason": {
+        "MaxLength": "Reason cannot exceed 500 characters."
+      },
+      "ExpiresAt": {
+        "MustBeFuture": "Expiration date must be in the future."
+      },
+      "Id": {
+        "Required": "Blacklist record ID is required."
+      }
+    },
+    "Auth": {
+      "Email": {
+        "Required": "Email address is required.",
+        "InvalidFormat": "Please enter a valid email address.",
+        "MaxLength": "Email address cannot exceed 150 characters."
+      },
+      "Code": {
+        "Required": "Verification code is required.",
+        "InvalidLength": "Verification code must be {0} characters long."
+      },
+      "Password": {
+        "Required": "Password is required.",
+        "MinLength": "Password must be at least 8 characters long.",
+        "MaxLength": "Password cannot exceed 100 characters.",
+        "RequiresUppercase": "Password must contain at least one uppercase letter.",
+        "RequiresLowercase": "Password must contain at least one lowercase letter.",
+        "RequiresDigit": "Password must contain at least one digit.",
+        "RequiresSpecialChar": "Password must contain at least one special character."
+      },
+      "Login": {
+        "UniqueValue": {
+          "Required": "Username or email address is required.",
+          "MaxLength": "Username or email address cannot exceed 150 characters.",
+          "MinLength": "Username or email address must be at least 3 characters long.",
+          "InvalidEmailFormat": "Please enter a valid email address."
+        },
+        "Password": {
+          "Required": "Password is required.",
+          "MinLength": "Password must be at least 8 characters long.",
+          "MaxLength": "Password cannot exceed 100 characters."
+        }
+      },
+      "Register": {
+        "Name": {
+          "Required": "First name is required.",
+          "MaxLength": "First name cannot exceed 40 characters.",
+          "MinLength": "First name must be at least 2 characters long.",
+          "InvalidFormat": "First name may contain only letters and spaces."
+        },
+        "Surname": {
+          "Required": "Last name is required.",
+          "MaxLength": "Last name cannot exceed 40 characters.",
+          "MinLength": "Last name must be at least 2 characters long.",
+          "InvalidFormat": "Last name may contain only letters and spaces."
+        },
+        "Username": {
+          "Required": "Username is required.",
+          "MaxLength": "Username cannot exceed 40 characters.",
+          "MinLength": "Username must be at least 3 characters long.",
+          "InvalidFormat": "Username may contain only letters, digits, underscores and dots."
+        },
+        "Email": {
+          "Required": "Email address is required.",
+          "InvalidFormat": "Please enter a valid email address.",
+          "MaxLength": "Email address cannot exceed 150 characters."
+        },
+        "Password": {
+          "Required": "Password is required.",
+          "MinLength": "Password must be at least 8 characters long.",
+          "MaxLength": "Password cannot exceed 100 characters.",
+          "RequiresUppercase": "Password must contain at least one uppercase letter.",
+          "RequiresLowercase": "Password must contain at least one lowercase letter.",
+          "RequiresDigit": "Password must contain at least one digit.",
+          "RequiresSpecialChar": "Password must contain at least one special character."
+        }
+      },
+      "TwoFactorVerify": {
+        "UserId": {
+          "Required": "User ID is required."
+        },
+        "Code": {
+          "Required": "Verification code is required.",
+          "InvalidLength": "Verification code must be 6 characters long."
+        }
+      },
+      "ForgotPassword": {
+        "Email": {
+          "Required": "Email address is required.",
+          "InvalidFormat": "Please enter a valid email address.",
+          "MaxLength": "Email address cannot exceed 150 characters."
+        }
+      },
+      "ResetPassword": {
+        "Email": {
+          "Required": "Email address is required.",
+          "InvalidFormat": "Please enter a valid email address.",
+          "MaxLength": "Email address cannot exceed 150 characters."
+        },
+        "Code": {
+          "Required": "Verification code is required.",
+          "InvalidLength": "Verification code must be {0} characters long."
+        },
+        "NewPassword": {
+          "Required": "Password is required.",
+          "MinLength": "Password must be at least 8 characters long.",
+          "MaxLength": "Password cannot exceed 100 characters.",
+          "RequiresUppercase": "Password must contain at least one uppercase letter.",
+          "RequiresLowercase": "Password must contain at least one lowercase letter.",
+          "RequiresDigit": "Password must contain at least one digit.",
+          "RequiresSpecialChar": "Password must contain at least one special character."
+        },
+        "NewPasswordConfirm": {
+          "Required": "Password confirmation is required.",
+          "Mismatch": "The passwords do not match."
+        }
+      },
+      "RefreshToken": {
+        "Required": "Refresh token is required."
+      }
+    },
+    "User": {
+      "FirstName": {
+        "Required": "First name is required.",
+        "MaxLength": "First name cannot exceed 50 characters."
+      },
+      "LastName": {
+        "Required": "Last name is required.",
+        "MaxLength": "Last name cannot exceed 50 characters."
+      },
+      "Username": {
+        "Required": "Username is required.",
+        "MaxLength": "Username cannot exceed 50 characters."
+      }
+    },
+    "Role": {
+      "Key": {
+        "Required": "Role key is required.",
+        "MaxLength": "Role key cannot exceed 50 characters."
+      },
+      "Description": {
+        "Required": "Role description is required.",
+        "MaxLength": "Role description cannot exceed 250 characters."
+      },
+      "Id": {
+        "Required": "Role ID is required."
+      }
+    },
+    "UserRole": {
+      "Id": {
+        "Required": "Role assignment ID is required."
+      }
+    },
+    "Permission": {
+      "Key": {
+        "NotEmpty": "Permission key is required.",
+        "MaxLength": "Permission key cannot exceed 100 characters."
+      },
+      "Description": {
+        "NotEmpty": "Permission description is required.",
+        "MaxLength": "Permission description cannot exceed 250 characters."
+      },
+      "Id": {
+        "NotEmpty": "Permission ID is required."
+      }
+    },
+    "UserPermission": {
+      "UserId": {
+        "NotEmpty": "User ID is required."
+      },
+      "PermissionId": {
+        "NotEmpty": "Permission ID is required."
+      },
+      "Id": {
+        "NotEmpty": "User permission ID is required."
+      }
+    },
+    "LoginHistory": {
+      "Status": {
+        "Invalid": "Invalid login status."
+      }
+    },
+    "UserSetting": {
+      "Key": {
+        "Invalid": "Invalid setting key."
+      },
+      "Value": {
+        "Required": "Setting value is required.",
+        "MaxLength": "Setting value cannot exceed 1000 characters."
+      }
+    },
+    "MetaDataKey": {
+      "Key": {
+        "Required": "Metadata key is required.",
+        "MaxLength": "Metadata key cannot exceed 100 characters."
+      },
+      "Description": {
+        "Required": "Description is required.",
+        "MaxLength": "Description cannot exceed 250 characters."
+      }
+    },
+    "UserMetaData": {
+      "MetaDataKeyId": {
+        "Required": "Metadata key selection is required."
+      },
+      "Value": {
+        "Required": "Metadata value is required.",
+        "MaxLength": "Metadata value cannot exceed 1000 characters."
+      }
+    },
+    "UserSessions": {
+      "HistoryId": {
+        "Required": "Session ID is required.",
+        "InvalidFormat": "Session ID is not in a valid format."
+      }
+    },
+    "ApiKeys": {
+      "Create": {
+        "Name": {
+          "Required": "API key name is required.",
+          "MaxLength": "API key name cannot exceed 200 characters."
+        },
+        "ExpiresAt": {
+          "MustBeFuture": "The expiry date must be in the future."
+        }
+      }
+    },
+    "System": {
+      "EnableMaintenance": {
+        "Message": {
+          "MaxLength": "The maintenance message cannot exceed 500 characters."
+        },
+        "Reason": {
+          "MaxLength": "The reason cannot exceed 100 characters."
+        },
+        "ScheduledDownTime": {
+          "MustBeFuture": "The scheduled downtime must be in the future."
+        }
+      }
+    },
+    "Backup": {
+      "FileName": {
+        "MaxLength": "File name cannot exceed 100 characters.",
+        "Invalid": "File name may contain only letters, digits, hyphens and underscores."
+      }
+    }
+  },
+  "Reports": {
+    "Mail": {
+      "Subject": "Report: {0} ({1})",
+      "Body": "The '{0}' report for {1} is attached."
+    }
+  },
+  "Validation": {
+    "TcknValidator": "'{PropertyName}' is not a valid Turkish identity number.",
+    "VknValidator": "'{PropertyName}' is not a valid tax number.",
+    "TaxNumberValidator": "'{PropertyName}' is not a valid tax or identity number.",
+    "IbanValidator": "'{PropertyName}' is not a valid IBAN.",
+    "TurkishMobileValidator": "'{PropertyName}' is not a valid mobile phone number.",
+    "LicensePlateValidator": "'{PropertyName}' is not a valid licence plate.",
+    "ProvinceValidator": "'{PropertyName}' is not a province of Türkiye."
+  }
+}

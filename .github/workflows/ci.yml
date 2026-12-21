@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      # The IronNet packages come from nuget.org.
+      - name: Build
+        run: dotnet build TestAPI.sln -c Release
+
+      # Mistakes that compile but fail at run time: unseeded permissions, missing language keys,
+      # per-user lists cached for everyone, SaveChanges in handlers… The checker is a single-file app
+      # in the public IronNet repository; it is fetched outside the workspace so it does not check itself.
+      - name: IronNet check
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/murataltinisik/IronNet/master/plugins/ironnet/skills/ironnet/scripts/ironnet-check.cs -o "$RUNNER_TEMP/ironnet-check.cs"
+          dotnet run "$RUNNER_TEMP/ironnet-check.cs" -- .

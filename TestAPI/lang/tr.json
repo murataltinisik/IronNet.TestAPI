@@ -1,0 +1,521 @@
+{
+  "Exceptions": {
+    "Filter": {
+      "Invalid": "Filtre ya da sıralama geçersiz. Alan adlarını ve değerleri kontrol edin."
+    },
+    "ConcurrencyConflict": "Bu kayıt başka biri tarafından değiştirildi. Yeniden yükleyip tekrar deneyin.",
+    "RateLimitExceeded": "İstek limiti aşıldı. Lütfen {0} saniye sonra tekrar deneyin.",
+    "ValidationFailed": "Gönderilen bilgiler doğrulanamadı. Lütfen alanları kontrol edin.",
+    "Unexpected": "İşlem sırasında beklenmeyen bir hata oluştu. Lütfen daha sonra tekrar deneyin.",
+    "Request": {
+      "HttpsRequired": "Bu istek HTTPS üzerinden gönderilmelidir.",
+      "MaintenanceMode": "Sistem bakımda. Lütfen daha sonra tekrar deneyin.",
+      "SuspiciousInput": "'{0}' alanının değeri izin verilmeyen içerik barındırıyor.",
+      "AccessDenied": "Bu kaynağa erişim yetkiniz bulunmuyor."
+    },
+    "UserSessions": {
+      "SessionTerminated": "Oturumunuz sona erdi. Devam etmek için lütfen yeniden giriş yapın."
+    },
+    "Pagination": {
+      "Invalid": "Sayfa ve sayfa boyutu en az 1 olmalıdır.",
+      "PageSizeExceeded": "Sayfa başına en fazla {0} kayıt listelenebilir."
+    },
+    "Recaptcha": {
+      "Invalid": "Güvenlik doğrulaması başarısız oldu. Lütfen sayfayı yenileyerek tekrar deneyin.",
+      "InvalidRequest": "Bu işlem güvenlik doğrulaması gerektiriyor ancak doğrulama bilgisi gönderilmedi."
+    },
+    "ApiKey": {
+      "NotFound": "API anahtarı bulunamadı.",
+      "Invalid": "API anahtarı geçersiz.",
+      "Revoked": "API anahtarı iptal edilmiştir.",
+      "Expired": "API anahtarının geçerlilik süresi dolmuştur.",
+      "Missing": "İstek bir API anahtarı içermiyor."
+    },
+    "User": {
+      "PermissionsChanged": "Yetkileriniz değişti. Lütfen yeniden giriş yapın.",
+      "TwoFactorRequired": "Bu işlem için iki adımlı doğrulama gerekiyor.",
+      "Unauthenticated": "Bu işlem için kimlik doğrulaması gerekiyor. Lütfen giriş yapın.",
+      "ForbiddenRole": "Bu işlem için yetkili bir role sahip değilsiniz. Gerekli roller: {0}",
+      "ForbiddenPermission": "Bu işlem için gerekli izne sahip değilsiniz. Gerekli izinler: {0}",
+      "NotFound": "Kullanıcı bulunamadı.",
+      "NotFoundByEmail": "Bu e-posta adresiyle kayıtlı bir kullanıcı bulunamadı.",
+      "DuplicateEmail": "Bu e-posta adresi zaten kayıtlı.",
+      "DuplicateUsername": "Bu kullanıcı adı başka bir hesap tarafından kullanılıyor.",
+      "Inactive": "Hesabınız devre dışı bırakılmıştır. Destek için yöneticinizle iletişime geçin.",
+      "Locked": "Hesabınız kilitlenmiştir. Destek için yöneticinizle iletişime geçin.",
+      "EmailNotConfirmed": "Devam etmek için e-posta adresinizi doğrulamanız gerekiyor.",
+      "StatusUnavailable": "Hesap durumunuz doğrulanamadı. Lütfen yeniden giriş yapın.",
+      "InvalidCredentials": "Kullanıcı adı, e-posta veya şifre hatalı.",
+      "NotDeleted": "Bu kullanıcı silinmemiş, geri yüklenemez."
+    },
+    "Auth": {
+      "InvalidCredentials": "Kullanıcı adı, e-posta veya şifre hatalı.",
+      "InvalidVerificationCode": "Doğrulama kodu geçersiz veya süresi dolmuş. Lütfen yeni bir kod talep edin.",
+      "InvalidRefreshToken": "Oturum bilgileriniz geçersiz veya süresi dolmuş. Lütfen yeniden giriş yapın.",
+      "RefreshTokenReuse": "Güvenlik nedeniyle oturumunuz sonlandırıldı. Lütfen yeniden giriş yapın."
+    },
+    "VerificationCode": {
+      "InvalidOrExpired": "Doğrulama kodu geçersiz veya süresi dolmuş. Lütfen yeni bir kod talep edin."
+    },
+    "BlackListIp": {
+      "NotFound": "Kara liste kaydı bulunamadı.",
+      "AlreadyExists": "Bu IP adresi zaten kara listede.",
+      "NotDeleted": "Kayıt silinmiş durumda olmadığından geri yüklenemez."
+    },
+    "Role": {
+      "NotFound": "Rol bulunamadı.",
+      "AlreadyExists": "Bu anahtarla tanımlanmış bir rol zaten mevcut.",
+      "NotDeleted": "Rol silinmiş durumda olmadığından geri yüklenemez."
+    },
+    "UserRole": {
+      "NotFound": "Rol ataması bulunamadı.",
+      "AlreadyExists": "Bu rol kullanıcıya zaten atanmış."
+    },
+    "Permission": {
+      "NotFound": "İzin bulunamadı.",
+      "AlreadyExists": "Bu anahtarla tanımlanmış bir izin zaten mevcut.",
+      "NotDeleted": "İzin silinmiş durumda olmadığından geri yüklenemez."
+    },
+    "UserPermission": {
+      "NotFound": "Kullanıcı izni bulunamadı.",
+      "AlreadyExists": "Bu izin kullanıcıya zaten tanımlanmış.",
+      "NotDeleted": "Kullanıcı izni silinmiş durumda olmadığından geri yüklenemez."
+    },
+    "MetaDataKey": {
+      "NotFound": "Metadata anahtarı bulunamadı.",
+      "DuplicateKey": "Bu metadata anahtarı zaten tanımlı.",
+      "NotDeleted": "Metadata anahtarı silinmiş durumda olmadığından geri yüklenemez."
+    },
+    "UserMetaData": {
+      "NotFound": "Metadata kaydı bulunamadı.",
+      "DuplicateKey": "Bu metadata anahtarı kullanıcı için zaten tanımlı.",
+      "Unauthorized": "Bu metadata kaydını silme yetkiniz bulunmuyor."
+    },
+    "LoginHistory": {
+      "NotFound": "Oturum kaydı bulunamadı."
+    },
+    "Backup": {
+      "NotFound": "Yedek bulunamadı.",
+      "NotFoundInBackupsFolder": "Yedek dosyası bulunamadı. Dosya silinmiş ya da taşınmış olabilir."
+    },
+    "Precondition": {
+      "Failed": "Bu kayıt başka biri tarafından değiştirildi. Yeniden yükleyip tekrar deneyin.",
+      "Required": "Bu istek kaydın sürümünü (If-Match başlığı) göndermelidir."
+    },
+    "Api": {
+      "VersionRetired": "API sürümü {0} artık kullanılamıyor."
+    },
+    "Settings": {
+      "NotAllowed": "'{0}' ayarı çalışma anında değiştirilemez.",
+      "Invalid": "'{0}' ayarı için verilen değer geçersiz."
+    },
+    "Workflow": {
+      "InvalidTransition": "Kayıt '{1}' durumundayken '{0}' uygulanamaz.",
+      "NotPermitted": "Bu adımı gerçekleştirme yetkiniz yok.",
+      "CommentRequired": "Bu adım için açıklama yazmanız gerekiyor."
+    },
+    "Image": {
+      "Invalid": "Dosya geçerli bir resim değil.",
+      "TooLarge": "Resim çok büyük."
+    },
+    "Report": {
+      "NotFound": "Rapor bulunamadı.",
+      "InvalidSchedule": "Rapor zamanlaması geçersiz.",
+      "InvalidRecipient": "Alıcılardan biri izin verilenler arasında değil.",
+      "TooManySchedules": "Zamanlanmış rapor sınırına ulaştınız.",
+      "TooLarge": "Rapor gönderilemeyecek kadar büyük."
+    },
+    "Payment": {
+      "GatewayError": "Ödeme sağlayıcısına ulaşılamadı.",
+      "InvalidCallback": "Ödeme bildirimi doğrulanamadı."
+    },
+    "Feature": {
+      "Disabled": "Bu özellik kullanılamıyor."
+    },
+    "Idempotency": {
+      "InProgress": "Aynı istek şu anda işleniyor. Lütfen bekleyin."
+    },
+    "Import": {
+      "CellTooLong": "Dosyadaki bir hücre çok uzun.",
+      "InvalidFile": "Dosya okunamadı.",
+      "InvalidValue": "'{0}', '{1}' için geçerli bir değer değil.",
+      "MissingColumn": "'{0}' sütunu eksik.",
+      "Required": "'{0}' boş olamaz.",
+      "TooLarge": "Dosya çok büyük.",
+      "TooManyRows": "Dosyada {0} satırdan fazla var."
+    },
+    "RefreshToken": {
+      "Invalid": "Geçersiz yenileme anahtarı.",
+      "Reused": "Yenileme anahtarı yeniden kullanıldı. Bütün oturumlar kapatıldı."
+    },
+    "Storage": {
+      "ContentMismatch": "Dosyanın içeriği türüyle ({0}) uyuşmuyor.",
+      "ExtensionNotAllowed": "Bu dosya türüne ({0}) izin verilmiyor.",
+      "FileTooLarge": "Dosya çok büyük. En fazla {0} MB olabilir.",
+      "Infected": "Dosya virüs tarayıcısı tarafından reddedildi."
+    },
+    "Tenant": {
+      "Invalid": "Kiracı kimliği geçersiz.",
+      "Mismatch": "Bu kiracıya erişemezsiniz.",
+      "NotFound": "Kiracı bulunamadı.",
+      "Required": "Bu istek için bir kiracı gerekiyor."
+    },
+    "UserSetting": {
+      "NotFound": "Ayar bulunamadı.",
+      "InvalidValue": "Bu ayar için değer geçerli değil.",
+      "DuplicateKey": "Bu ayar zaten var.",
+      "Unauthorized": "Bu ayarı değiştiremezsiniz."
+    }
+  },
+  "Responses": {
+    "Auth": {
+      "ForgotPassword": {
+        "Sent": "Şifre sıfırlama kodu e-posta adresinize gönderildi.",
+        "Subject": "Şifre Sıfırlama Kodu",
+        "Body": "Şifre sıfırlama kodunuz: <b>{0}</b><br/>Kod 2 dakika boyunca geçerlidir. Bu talebi siz oluşturmadıysanız bu e-postayı dikkate almayın."
+      },
+      "ResetPassword": {
+        "Success": "Şifreniz başarıyla güncellendi. Yeni şifrenizle giriş yapabilirsiniz."
+      },
+      "Logout": {
+        "Success": "Oturumunuz güvenli bir şekilde sonlandırıldı."
+      },
+      "User": {
+        "SendEmailVerification": {
+          "Subject": "E-posta Doğrulama Kodu",
+          "Body": "E-posta doğrulama kodunuz: <b>{0}</b><br/>Kod 2 dakika boyunca geçerlidir.",
+          "Sent": "Doğrulama kodu e-posta adresinize gönderildi."
+        },
+        "UpdatePassword": {
+          "Success": "Şifreniz başarıyla güncellendi."
+        },
+        "VerifyEmail": {
+          "Success": "E-posta adresiniz başarıyla doğrulandı."
+        },
+        "SendEmailChange": {
+          "Subject": "E-posta Değişikliği Kodu",
+          "Body": "E-posta değişikliği kodunuz: <b>{0}</b><br/>Kod 2 dakika boyunca geçerlidir. Bu talebi siz oluşturmadıysanız bu e-postayı dikkate almayın.",
+          "Sent": "Doğrulama kodu yeni e-posta adresinize gönderildi."
+        },
+        "ConfirmEmailChange": {
+          "Success": "E-posta adresiniz değiştirildi."
+        }
+      }
+    },
+    "UserSessions": {
+      "RemoteLogout": {
+        "Success": "Kullanıcının oturumu başarıyla sonlandırıldı."
+      }
+    },
+    "ApiKey": {
+      "SendCode": {
+        "Subject": "API Anahtarı Doğrulama Kodu",
+        "Body": "API anahtarı işleminiz için doğrulama kodunuz: <b>{0}</b><br/>Kod 2 dakika boyunca geçerlidir. Bu işlemi siz başlatmadıysanız hesap güvenliğinizi kontrol edin.",
+        "Sent": "Doğrulama kodu e-posta adresinize gönderildi."
+      }
+    }
+  },
+  "Mail": {
+    "Auth": {
+      "TwoFactor": {
+        "Subject": "Giriş Doğrulama Kodu",
+        "Body": "Giriş doğrulama kodunuz: <b>{0}</b><br/>Kod 2 dakika boyunca geçerlidir. Bu giriş denemesi size ait değilse şifrenizi hemen değiştirin."
+      }
+    }
+  },
+  "Validations": {
+    "Common": {
+      "Id": {
+        "Required": "Kayıt kimliği zorunludur."
+      },
+      "Page": {
+        "Required": "Sayfa numarası zorunludur.",
+        "GreaterThan": "Sayfa numarası 0'dan büyük olmalıdır."
+      },
+      "Size": {
+        "Required": "Sayfa boyutu zorunludur.",
+        "GreaterThan": "Sayfa boyutu 0'dan büyük olmalıdır.",
+        "MaxSize": "Sayfa boyutu en fazla {0} olabilir."
+      },
+      "UserId": {
+        "Required": "Kullanıcı kimliği zorunludur.",
+        "InvalidFormat": "Kullanıcı kimliği geçerli bir formatta değil."
+      },
+      "VerificationCode": {
+        "Required": "Doğrulama kodu zorunludur.",
+        "InvalidLength": "Doğrulama kodu {0} karakterden oluşmalıdır."
+      }
+    },
+    "BlackListIp": {
+      "IpAddress": {
+        "Required": "IP adresi zorunludur.",
+        "Invalid": "Geçerli bir IP adresi girin."
+      },
+      "Reason": {
+        "MaxLength": "Açıklama en fazla 500 karakter olabilir."
+      },
+      "ExpiresAt": {
+        "MustBeFuture": "Bitiş tarihi ileri bir tarih olmalıdır."
+      },
+      "Id": {
+        "Required": "Kara liste kaydı kimliği zorunludur."
+      }
+    },
+    "Auth": {
+      "Email": {
+        "Required": "E-posta adresi zorunludur.",
+        "InvalidFormat": "Geçerli bir e-posta adresi girin.",
+        "MaxLength": "E-posta adresi en fazla 150 karakter olabilir."
+      },
+      "Code": {
+        "Required": "Doğrulama kodu zorunludur.",
+        "InvalidLength": "Doğrulama kodu {0} karakterden oluşmalıdır."
+      },
+      "Password": {
+        "Required": "Şifre zorunludur.",
+        "MinLength": "Şifre en az 8 karakter olmalıdır.",
+        "MaxLength": "Şifre en fazla 100 karakter olabilir.",
+        "RequiresUppercase": "Şifre en az bir büyük harf içermelidir.",
+        "RequiresLowercase": "Şifre en az bir küçük harf içermelidir.",
+        "RequiresDigit": "Şifre en az bir rakam içermelidir.",
+        "RequiresSpecialChar": "Şifre en az bir özel karakter içermelidir."
+      },
+      "Login": {
+        "UniqueValue": {
+          "Required": "Kullanıcı adı veya e-posta adresi zorunludur.",
+          "MaxLength": "Kullanıcı adı veya e-posta adresi en fazla 150 karakter olabilir.",
+          "MinLength": "Kullanıcı adı veya e-posta adresi en az 3 karakter olmalıdır.",
+          "InvalidEmailFormat": "Geçerli bir e-posta adresi girin."
+        },
+        "Password": {
+          "Required": "Şifre zorunludur.",
+          "MinLength": "Şifre en az 8 karakter olmalıdır.",
+          "MaxLength": "Şifre en fazla 100 karakter olabilir."
+        }
+      },
+      "Register": {
+        "Name": {
+          "Required": "Ad zorunludur.",
+          "MaxLength": "Ad en fazla 40 karakter olabilir.",
+          "MinLength": "Ad en az 2 karakter olmalıdır.",
+          "InvalidFormat": "Ad yalnızca harf ve boşluk içerebilir."
+        },
+        "Surname": {
+          "Required": "Soyad zorunludur.",
+          "MaxLength": "Soyad en fazla 40 karakter olabilir.",
+          "MinLength": "Soyad en az 2 karakter olmalıdır.",
+          "InvalidFormat": "Soyad yalnızca harf ve boşluk içerebilir."
+        },
+        "Username": {
+          "Required": "Kullanıcı adı zorunludur.",
+          "MaxLength": "Kullanıcı adı en fazla 40 karakter olabilir.",
+          "MinLength": "Kullanıcı adı en az 3 karakter olmalıdır.",
+          "InvalidFormat": "Kullanıcı adı yalnızca harf, rakam, alt çizgi ve nokta içerebilir."
+        },
+        "Email": {
+          "Required": "E-posta adresi zorunludur.",
+          "InvalidFormat": "Geçerli bir e-posta adresi girin.",
+          "MaxLength": "E-posta adresi en fazla 150 karakter olabilir."
+        },
+        "Password": {
+          "Required": "Şifre zorunludur.",
+          "MinLength": "Şifre en az 8 karakter olmalıdır.",
+          "MaxLength": "Şifre en fazla 100 karakter olabilir.",
+          "RequiresUppercase": "Şifre en az bir büyük harf içermelidir.",
+          "RequiresLowercase": "Şifre en az bir küçük harf içermelidir.",
+          "RequiresDigit": "Şifre en az bir rakam içermelidir.",
+          "RequiresSpecialChar": "Şifre en az bir özel karakter içermelidir."
+        }
+      },
+      "TwoFactorVerify": {
+        "UserId": {
+          "Required": "Kullanıcı kimliği zorunludur."
+        },
+        "Code": {
+          "Required": "Doğrulama kodu zorunludur.",
+          "InvalidLength": "Doğrulama kodu 6 karakterden oluşmalıdır."
+        }
+      },
+      "ForgotPassword": {
+        "Email": {
+          "Required": "E-posta adresi zorunludur.",
+          "InvalidFormat": "Geçerli bir e-posta adresi girin.",
+          "MaxLength": "E-posta adresi en fazla 150 karakter olabilir."
+        }
+      },
+      "ResetPassword": {
+        "Email": {
+          "Required": "E-posta adresi zorunludur.",
+          "InvalidFormat": "Geçerli bir e-posta adresi girin.",
+          "MaxLength": "E-posta adresi en fazla 150 karakter olabilir."
+        },
+        "Code": {
+          "Required": "Doğrulama kodu zorunludur.",
+          "InvalidLength": "Doğrulama kodu {0} karakterden oluşmalıdır."
+        },
+        "NewPassword": {
+          "Required": "Şifre zorunludur.",
+          "MinLength": "Şifre en az 8 karakter olmalıdır.",
+          "MaxLength": "Şifre en fazla 100 karakter olabilir.",
+          "RequiresUppercase": "Şifre en az bir büyük harf içermelidir.",
+          "RequiresLowercase": "Şifre en az bir küçük harf içermelidir.",
+          "RequiresDigit": "Şifre en az bir rakam içermelidir.",
+          "RequiresSpecialChar": "Şifre en az bir özel karakter içermelidir."
+        },
+        "NewPasswordConfirm": {
+          "Required": "Şifre tekrarı zorunludur.",
+          "Mismatch": "Girilen şifreler birbiriyle eşleşmiyor."
+        }
+      },
+      "RefreshToken": {
+        "Required": "Yenileme token'ı zorunludur."
+      }
+    },
+    "User": {
+      "FirstName": {
+        "Required": "Ad zorunludur.",
+        "MaxLength": "Ad en fazla 50 karakter olabilir."
+      },
+      "LastName": {
+        "Required": "Soyad zorunludur.",
+        "MaxLength": "Soyad en fazla 50 karakter olabilir."
+      },
+      "Username": {
+        "Required": "Kullanıcı adı zorunludur.",
+        "MaxLength": "Kullanıcı adı en fazla 50 karakter olabilir."
+      }
+    },
+    "Role": {
+      "Key": {
+        "Required": "Rol anahtarı zorunludur.",
+        "MaxLength": "Rol anahtarı en fazla 50 karakter olabilir."
+      },
+      "Description": {
+        "Required": "Rol açıklaması zorunludur.",
+        "MaxLength": "Rol açıklaması en fazla 250 karakter olabilir."
+      },
+      "Id": {
+        "Required": "Rol kimliği zorunludur."
+      }
+    },
+    "UserRole": {
+      "Id": {
+        "Required": "Rol ataması kimliği zorunludur."
+      }
+    },
+    "Permission": {
+      "Key": {
+        "NotEmpty": "İzin anahtarı zorunludur.",
+        "MaxLength": "İzin anahtarı en fazla 100 karakter olabilir."
+      },
+      "Description": {
+        "NotEmpty": "İzin açıklaması zorunludur.",
+        "MaxLength": "İzin açıklaması en fazla 250 karakter olabilir."
+      },
+      "Id": {
+        "NotEmpty": "İzin kimliği zorunludur."
+      }
+    },
+    "UserPermission": {
+      "UserId": {
+        "NotEmpty": "Kullanıcı kimliği zorunludur."
+      },
+      "PermissionId": {
+        "NotEmpty": "İzin kimliği zorunludur."
+      },
+      "Id": {
+        "NotEmpty": "Kullanıcı izni kimliği zorunludur."
+      }
+    },
+    "LoginHistory": {
+      "Status": {
+        "Invalid": "Geçersiz giriş durumu."
+      }
+    },
+    "UserSetting": {
+      "Key": {
+        "Invalid": "Geçersiz ayar anahtarı."
+      },
+      "Value": {
+        "Required": "Ayar değeri zorunludur.",
+        "MaxLength": "Ayar değeri en fazla 1000 karakter olabilir."
+      }
+    },
+    "MetaDataKey": {
+      "Key": {
+        "Required": "Metadata anahtarı zorunludur.",
+        "MaxLength": "Metadata anahtarı en fazla 100 karakter olabilir."
+      },
+      "Description": {
+        "Required": "Açıklama zorunludur.",
+        "MaxLength": "Açıklama en fazla 250 karakter olabilir."
+      }
+    },
+    "UserMetaData": {
+      "MetaDataKeyId": {
+        "Required": "Metadata anahtarı seçimi zorunludur."
+      },
+      "Value": {
+        "Required": "Metadata değeri zorunludur.",
+        "MaxLength": "Metadata değeri en fazla 1000 karakter olabilir."
+      }
+    },
+    "UserSessions": {
+      "HistoryId": {
+        "Required": "Oturum kimliği zorunludur.",
+        "InvalidFormat": "Oturum kimliği geçerli bir formatta değil."
+      }
+    },
+    "Backup": {
+      "Id": {
+        "Required": "Yedek kimliği zorunludur."
+      },
+      "FileName": {
+        "MaxLength": "Dosya adı en fazla 100 karakter olabilir.",
+        "Invalid": "Dosya adı yalnızca harf, rakam, tire ve alt çizgi içerebilir."
+      },
+      "FileType": {
+        "Invalid": "Geçersiz dosya tipi."
+      }
+    },
+    "ApiKeys": {
+      "Create": {
+        "Name": {
+          "Required": "API anahtarı adı zorunludur.",
+          "MaxLength": "API anahtarı adı en fazla 200 karakter olabilir."
+        },
+        "ExpiresAt": {
+          "MustBeFuture": "Son kullanma tarihi gelecekte olmalıdır."
+        }
+      }
+    },
+    "System": {
+      "EnableMaintenance": {
+        "Message": {
+          "MaxLength": "Bakım mesajı en fazla 500 karakter olabilir."
+        },
+        "Reason": {
+          "MaxLength": "Sebep en fazla 100 karakter olabilir."
+        },
+        "ScheduledDownTime": {
+          "MustBeFuture": "Planlanan bakım zamanı gelecekte olmalıdır."
+        }
+      }
+    }
+  },
+  "Reports": {
+    "Mail": {
+      "Subject": "Rapor: {0} ({1})",
+      "Body": "{1} dönemine ait '{0}' raporu ektedir."
+    }
+  },
+  "Validation": {
+    "TcknValidator": "'{PropertyName}' geçerli bir T.C. kimlik numarası değil.",
+    "VknValidator": "'{PropertyName}' geçerli bir vergi kimlik numarası değil.",
+    "TaxNumberValidator": "'{PropertyName}' geçerli bir vergi ya da T.C. kimlik numarası değil.",
+    "IbanValidator": "'{PropertyName}' geçerli bir IBAN değil.",
+    "TurkishMobileValidator": "'{PropertyName}' geçerli bir cep telefonu numarası değil.",
+    "LicensePlateValidator": "'{PropertyName}' geçerli bir araç plakası değil.",
+    "ProvinceValidator": "'{PropertyName}' Türkiye'nin bir ili değil."
+  }
+}
